@@ -1,0 +1,10 @@
+{
+  "name": "svp-vfp-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Syllable helpers for the SynthV (.svp) <-> VOX Factory (.vfp) converters",
+  "license": "MIT",
+  "dependencies": {
+    "wanakana": "5.3.1"
+  }
+}

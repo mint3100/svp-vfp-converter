@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# project and audio files are never part of the repository
+*.svp
+*.vfp
+*.wav
+*.flac
+*.mp3
