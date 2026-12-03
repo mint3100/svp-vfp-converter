@@ -10,6 +10,10 @@ SynthV에서 만든 보컬 프로젝트를 VOX Factory로, VOX Factory 프로젝
 > and the output follows each app's own rules so that VOX Factory can generate every clip and SynthV opens the
 > project without a clean-up prompt. Built with Claude (Anthropic).
 
+> 🖥️ **macOS 앱**: 명령줄 없이 쓰려면 [SVP-VFP Converter (macOS)](https://github.com/mint3100/svp-vfp-converter-macos)를 쓰세요.
+> 같은 변환 규칙을 Swift로 옮긴 앱이라 Python·Node.js 없이 동작하고, 결과도 이 스크립트와 같습니다.
+> [내려받기 (dmg)](https://github.com/mint3100/svp-vfp-converter-macos/releases/latest)
+
 ---
 
 ## 🤖 Claude로 만들었습니다
@@ -233,6 +237,8 @@ SynthV에서 열면 **목소리만 고르면** 됩니다. 이쪽도 목소리는
 | `vf_syllable.js` | 발음 표기 모델, 일본어 표기, 끄는 노트 처리 (Node) |
 | `selftest.py` | 왕복 자체 점검 |
 | `package.json` | wanakana 의존성 |
+
+macOS 앱(SwiftUI)은 별도 저장소 [svp-vfp-converter-macos](https://github.com/mint3100/svp-vfp-converter-macos)에 있습니다.
 
 ## 라이선스
 
